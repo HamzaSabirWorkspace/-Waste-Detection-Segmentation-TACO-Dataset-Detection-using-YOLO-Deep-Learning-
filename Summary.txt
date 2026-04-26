@@ -1,0 +1,40 @@
+Deep Learning for Perception – Project Summary (CS4045)
+
+Developed and evaluated multiple deep learning pipelines across regression, image classification, NLP, and computer vision tasks. Work emphasized systematic experimentation, model comparison, and performance analysis.
+
+1. Linear Regression Analysis – California Housing Dataset
+   - Performed EDA using NumPy (no Pandas), computed skewness, correlation matrices, and heatmaps.
+   - Implemented single‑column and multi‑column linear regression with polynomial features.
+   - Compared Linear Regression and SGD Regressor using MSE, MAE, R², RMSE.
+   - Applied 5‑fold cross‑validation and normalization/standardization.
+   - Analyzed overfitting risks with higher‑degree polynomials.
+
+2. ANN & CNN for CIFAR‑10 Classification
+   - Designed fully‑connected ANN architectures (no pretrained models or transformers allowed).
+   - Implemented CNN and hybrid CNN+ANN models for image classification.
+   - Achieved ≥70% test accuracy using activation functions, normalization, dropout, and data augmentation.
+   - Compared representational capacity, inductive bias, and feature extraction of ANN vs CNN.
+
+3. Topic Modeling & Sentiment Analysis on Financial Text
+   - Preprocessed financial text (cleaning, tokenization, stopword removal).
+   - Performed LDA topic modeling with coherence evaluation.
+   - Built three sentiment analysis systems: FinBERT, local open‑source LLM (zero‑shot/few‑shot), and RAG‑enhanced LLM using FAISS.
+   - Compared accuracy, precision, recall, F1, confusion matrices.
+   - Applied fine‑tuning if all methods scored below 90% accuracy.
+
+4. Waste Detection & Segmentation (TACO Dataset)
+   - Subset to 5 most frequent waste classes; performed EDA on class imbalance.
+   - Applied data augmentation (flips, color jitter, mosaic).
+   - Trained YOLOv8 for object detection (precision, recall, mAP@50, mAP@50‑95).
+   - Implemented custom U‑Net for semantic segmentation (IoU, Dice score).
+   - Compared detection vs segmentation challenges (class imbalance, object overlap).
+
+5. Urdu Poetry Generation – Seq2Seq Models
+   - Loaded Urdu poetry dataset; tokenized and created padded sequences.
+   - Implemented Simple RNN, LSTM, and Transformer architectures.
+   - Trained each with Adam, RMSprop, and SGD (9 total combinations).
+   - Evaluated using perplexity, accuracy, loss, training time.
+   - Performed hyperparameter tuning (layers, dropout, LR, batch size, attention heads).
+   - Generated poetry with different temperatures (0.7, 1.0, 1.3) and rated on fluency, coherence, poetic quality.
+
+All work includes runnable Jupyter/Colab notebooks, formal PDF reports (LaTeX for final project), checkpoints, and README instructions. Emphasizes reproducibility, experiment tracking, and critical analysis.
